@@ -1,0 +1,4 @@
+{
+  "builds": [ { "src": "card.py", "use": "@vercel/python" } ],
+  "routes": [ { "src": "/(.*)", "dest": "card.py" } ]
+}
